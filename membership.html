@@ -1,11 +1,24 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=AW-18529435992"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "AW-18529435992");
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Get your annual passes for The Club at MariMack."
+      content="Annual golf passes at The Club at MariMack in Kearney, MO. Get 4% cash back, 10% off food and drinks, 5% off merchandise and exclusive event invites."
     />
     <link
       rel="shortcut icon"
@@ -195,13 +208,14 @@
                 animation-name: fadeInUp;
               "
             >
-              <h2>Passes</h2>
+              <!-- <h2>Passes</h2> -->
 
               <div
                 class="rates-notice rates-notice-on-membership-page p-5 wow fadeInUp"
                 data-wow-offset="120"
                 data-wow-delay=".1s"
               >
+                <div class="tech-bar"></div>
                 <span
                   ><img
                     class=""
@@ -230,7 +244,7 @@
               <div>
                 <div class="something-to-note">
                   <div class="row">
-                    <div class="col-12 col-md">
+                    <div class="col-12 col-md-10">
                       <svg
                         class="crest"
                         data-name="Layer_1"
@@ -253,16 +267,14 @@
                         />
                       </svg>
                       <span class="indention"></span>
-                      The Unlimited and Pool Only Passes will require a one-time
-                      intiation fee, including those upgrading from a non-pool
-                      pass.
+                      We extend a 10% discount on passes to retired/active
+                      duty military and first responders (police, fire, and
+                      paramedics) with valid ID.
                       <span class="highlighted">
-                        These fees are waived for Veterans and Porter
-                        Communities residents. All fees subject to sales
-                        tax.</span
+                        All fees subject to sales tax.</span
                       >
                     </div>
-                    <div class="col-12 col-md-6 fees">
+                    <!-- <div class="col-12 col-md-6 fees">
                       <div class="fees-title">
                         The Unlimited and Pool Only Initiation Fees
                       </div>
@@ -277,18 +289,14 @@
                           <div class="spanner"></div>
                           <div data-sanity-annual="seniorIF">$184.37</div>
                         </div>
-                        <!-- <div class="fee-row">
-                          <div>Each Additional Junior</div>
-                          <div class="spanner"></div>
-                          <div>$4.99</div>
-                        </div> -->
+                   
                       </div>
-                    </div>
+                    </div> -->
                   </div>
                 </div>
 
                 <div class="table-responsive">
-                  <table class="table-one">
+                  <table id="passes" class="table-one">
                     <thead>
                       <tr>
                         <th scope="col"></th>
@@ -483,7 +491,7 @@
             <!--* Annual Rates Table End -->
 
             <!--* Veterans and Residents Start -->
-            <div
+            <!-- <div
               class="tab-content veterans wow fadeInUp"
               data-wow-offset="120"
               data-wow-delay=".1s"
@@ -729,9 +737,8 @@
                   </table>
                 </div>
 
-                <!--* Veterans End -->
               </div>
-            </div>
+            </div> -->
           </div>
         </div>
       </div>
